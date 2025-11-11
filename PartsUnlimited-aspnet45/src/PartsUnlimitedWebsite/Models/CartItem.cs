@@ -5,6 +5,7 @@ namespace PartsUnlimited.Models
 {
     public class CartItem : ILineItem
     {
+        //Sivasli Yigido nun ilk kod degisikligi
         [Key]
         public int CartItemId { get; set; }
 

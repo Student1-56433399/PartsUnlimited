@@ -5,7 +5,7 @@ namespace PartsUnlimited.Models
 {
     public class CartItem : ILineItem
     {
-        //Sivasli Yigido nun github kod degisikligi
+        //Sivasli Yigido nun github ikinci kod degisikligi
         [Key]
         public int CartItemId { get; set; }
 
